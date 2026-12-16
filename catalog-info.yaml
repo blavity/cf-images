@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: cf-images
+  description: "Offload, Store, Resize & Optimize with Cloudflare Images - plugin for WordPress"
+  annotations:
+    github.com/project-slug: blavity/cf-images
+spec:
+  type: service
+  lifecycle: production
+  owner: engineering
